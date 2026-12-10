@@ -10,6 +10,7 @@ do [monitor-service](https://github.com/ControleOnline/monitor-service) (`c3po`,
 ## Páginas
 
 - [[Instalacao]]: requisitos, download do zip e configuração no wp-admin.
-- [[Endpoint]]: `/wp-json/controleonline/v1/health`, campos e o que nunca é exposto.
+- [[Endpoint]]: `/wp-json/controleonline/v1/health` (contrato 1.1), métricas do servidor via WP-Cron,
+  `healthcheck.json` e o que nunca é exposto.
 - [[Auto-registro]]: quando registra, retry pelo WP-Cron e situação na tela.
 - [[Fluxo-de-release]]: branches, RC, tag e zip.
